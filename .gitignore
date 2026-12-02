@@ -1,0 +1,9 @@
+# Release files are uploaded to GitHub Releases, never committed
+release-assets/
+*.exe
+*.dll
+*.zip
+*.pfx
+*.pdb
+.DS_Store
+Thumbs.db
