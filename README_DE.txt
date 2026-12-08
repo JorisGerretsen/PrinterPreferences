@@ -85,6 +85,10 @@ Profillösung):
 
 Versionshistorie
 ----------------
+Version 2.2.2 (Dezember 2026)
+- Sicherheits- und Zuverlässigkeitsverbesserungen beim Start.
+- Separate Administratoranleitung hinzugefügt (README_ADMIN.txt).
+
 Version 2.2.1 (Dezember 2026)
 - Verbessertes Installationsprogramm: eine alte Programmversion wird jetzt
   vollständig entfernt.

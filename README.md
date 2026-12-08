@@ -1,4 +1,4 @@
-# Printer Preferences (v2.2.1)
+# Printer Preferences (v2.2.2)
 
 **Printer Preferences** preserves and restores your default printer and per-user printing preferences (duplex, paper tray, color/black-and-white, finishing, user codes, etc.) in non-persistent **RDS, AVD, and Citrix environments** using **FSLogix profile containers** or other roaming profiles.
 
@@ -86,6 +86,7 @@ The setup, the application and its library are Authenticode-signed (`CN=Joris Ge
 - [User Guide (English)](./README_EN.txt)
 - [Gebruikershandleiding (Nederlands)](./README_NL.txt)
 - [Benutzerhandbuch (Deutsch)](./README_DE.txt)
+- [Administrator & Deployment Guide](./README_ADMIN.txt)
 
 ---
 

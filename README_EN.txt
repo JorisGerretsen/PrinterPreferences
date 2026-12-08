@@ -82,6 +82,10 @@ profile solution):
 
 Version history
 ---------------
+Version 2.2.2 (December 2026)
+- Security and reliability improvements for startup.
+- Added a separate administrator guide (README_ADMIN.txt).
+
 Version 2.2.1 (December 2026)
 - Improved installer: an old version of the program is now fully removed.
 

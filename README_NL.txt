@@ -84,6 +84,10 @@ een andere profieloplossing):
 
 Versiegeschiedenis
 ------------------
+Versie 2.2.2 (december 2026)
+- Beveiligings- en betrouwbaarheidsverbeteringen bij het opstarten.
+- Aparte beheerdershandleiding toegevoegd (README_ADMIN.txt).
+
 Versie 2.2.1 (december 2026)
 - Verbeterd installatieprogramma: een oude versie van het programma wordt nu
   volledig opgeruimd.
